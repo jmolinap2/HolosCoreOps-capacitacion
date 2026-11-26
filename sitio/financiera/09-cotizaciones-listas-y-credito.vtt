@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:11.141
+Una lista de precios guarda precios especiales para un grupo de clientes, por ejemplo los mayoristas. Abre Ventas, Listas de precios.
+
+2
+00:00:11.960 --> 00:00:20.774
+Pulsa Crear lista de precios. Escribe un código corto y un nombre. El código no se puede cambiar después.
+
+3
+00:00:21.560 --> 00:00:34.444
+Cada línea dice desde qué cantidad aplica el precio. Aquí, desde una unidad cuesta 9 dólares, y desde diez unidades, 8 con 50. A la derecha ves el precio normal del producto para comparar.
+
+4
+00:00:35.240 --> 00:00:42.311
+Pulsa Guardar. La lista aparece activa, con sus dos precios.
+
+5
+00:00:43.080 --> 00:00:50.187
+Ahora la lista se asigna al cliente. Abre Ventas, Clientes, busca al cliente y pulsa el lápiz para editarlo.
+
+6
+00:00:52.880 --> 00:01:04.604
+El límite de crédito es lo máximo que el cliente puede deber; con cero, la caja no le vende a crédito. El plazo de pago fija el vencimiento de sus facturas. Elige la lista de mayoristas.
+
+7
+00:01:05.440 --> 00:01:12.487
+Pulsa Guardar. Desde ahora, sus pedidos y cotizaciones toman los precios de esa lista.
+
+8
+00:01:13.280 --> 00:01:25.189
+Una cotización es la propuesta que envías antes de vender. Abre Ventas, Cotizaciones, y pulsa Crear cotización. Elige el cliente y el almacén; la vigencia se propone a quince días.
+
+9
+00:01:25.960 --> 00:01:38.113
+Elige el producto y escribe la cantidad. Como el cliente pide doce unidades y tiene la lista de mayoristas, el precio propuesto es 8 con 50. El total ya suma el impuesto.
+
+10
+00:01:38.880 --> 00:01:47.856
+Pulsa Guardar. La cotización queda Vigente, con su número. Todavía no reserva mercadería ni emite factura.
+
+11
+00:01:48.640 --> 00:01:58.856
+Cuando el cliente acepta, pulsa Convertir y confirma. Se crea un pedido con los mismos precios, aunque la lista cambie después. La cotización queda Convertida en pedido.
+
+12
+00:01:59.640 --> 00:02:06.059
+Abre Ventas, Pedidos, y busca el pedido. Pulsa Confirmar: el pedido queda listo para facturar.
+
+13
+00:02:09.840 --> 00:02:21.751
+Pulsa Facturar y confirma. Si la factura hiciera pasar al cliente de su límite de crédito, el sistema la rechaza y te avisa; en ese caso, cobra o sube el límite.
+
+14
+00:02:22.560 --> 00:02:35.148
+Listo. Ya sabes crear una lista de precios por cantidad, asignar crédito y plazo a un cliente, cotizar, convertir en pedido y facturar. La factura vence según el plazo del cliente.
