@@ -9,45 +9,45 @@ Toda cirugía empieza con una cotización. Abre Atención clínica, Cirugía amb
 Elige al paciente, el procedimiento y el primer servicio que vas a cotizar, por ejemplo, los honorarios del cirujano.
 
 3
-00:00:22.320 --> 00:00:34.139
+00:00:36.960 --> 00:00:48.778
 Agrega otra línea para el derecho de quirófano. El subtotal se calcula solo. Escribe los términos: qué incluye el precio y cómo funciona el anticipo.
 
 4
-00:00:48.000 --> 00:00:54.503
+00:01:09.520 --> 00:01:16.023
 Pulsa Guardar. La cotización queda como borrador, con su número consecutivo.
 
 5
-00:00:55.440 --> 00:01:02.731
+00:01:17.280 --> 00:01:24.571
 Cuando el precio está listo, pulsa Emitir y confirma. Una cotización emitida ya no se puede editar.
 
 6
-00:01:03.520 --> 00:01:16.999
+00:01:25.360 --> 00:01:38.839
 Si el paciente acepta, pulsa Aceptar contrato. Registra quién acepta y la referencia del documento firmado, elige la bodega y confirma. La venta se reconoce en este momento.
 
 7
-00:01:20.400 --> 00:01:33.943
+00:01:42.400 --> 00:01:55.943
 Para reservar el quirófano, pulsa Registrar anticipo. Indica el monto, la forma de pago y la referencia de la transferencia. El anticipo es un abono sobre el cobro del contrato.
 
 8
-00:01:40.080 --> 00:01:48.853
+00:02:02.080 --> 00:02:10.853
 Abre el detalle del contrato. Verás el total, lo pagado y el saldo, con el anticipo registrado.
 
 9
-00:01:49.680 --> 00:02:01.841
+00:02:11.680 --> 00:02:23.841
 Cierra el detalle y pulsa Crear caso. Elige al cirujano, su rol y agrega observaciones. El caso reutiliza el cobro del contrato, y no factura otra vez.
 
 10
-00:02:06.560 --> 00:02:17.186
+00:02:33.200 --> 00:02:43.826
 Ahora reserva el quirófano. Abre Programación: el calendario semanal muestra cada sala. Pulsa Programar cirugía.
 
 11
-00:02:17.960 --> 00:02:28.638
+00:02:44.600 --> 00:02:55.278
 Elige al paciente y el quirófano, indica la hora de inicio y de fin, y marca el procedimiento. El sistema no permite dos cirugías cruzadas en la misma sala.
 
 12
-00:02:29.440 --> 00:02:42.465
+00:02:56.040 --> 00:03:09.065
 Pulsa Guardar. La cirugía aparece como un bloque en el calendario, en la sala y el horario elegidos. Si queda en otra semana, usa las flechas para llegar a ella.
 
 13
-00:02:43.240 --> 00:02:54.672
+00:03:09.840 --> 00:03:21.272
 Listo. El caso quirúrgico está creado y el quirófano reservado. En el siguiente video verás los insumos y los honorarios.

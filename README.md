@@ -21,22 +21,14 @@ La aplicación enlaza a cada serie desde `angular/src/assets/appconfig*.json` (c
 
 Un único proyecto de Cloudflare Pages:
 
-- **Proyecto:** `holoscoreops-capacitacion` (`https://holoscoreops-capacitacion.pages.dev`)
-- **Carpeta que se publica:** `sitio`
+- **Proyecto:** `holos-capacitacion` (`https://holos-capacitacion.pages.dev`), conectado a este repositorio de GitHub.
+- **Rama de producción:** `main`. **Comando de compilación:** vacío. **Directorio de salida:** `sitio`.
 - **Tamaño máximo por archivo:** 25 MiB (hoy el video más pesado ronda los 13 MB).
 
-Se publicó con subida directa (no está conectado a GitHub). Para publicar a mano, con un token de API de Cloudflare limitado
-al permiso «Cloudflare Pages: Editar» (créalo en el panel y bórralo al terminar), desde la raíz de este repositorio:
+Cloudflare publica solo al recibir el push a `main`, como hacía Netlify. Los despliegues y sus registros están en el panel
+(Workers y Pages → `holos-capacitacion` → Deployments).
 
-```powershell
-$env:CLOUDFLARE_API_TOKEN = "<token>"; $env:CLOUDFLARE_ACCOUNT_ID = "<id de la cuenta>"
-pnpm dlx wrangler pages deploy sitio --project-name holoscoreops-capacitacion --branch main
-```
-
-`wrangler` deja un `wrangler.jsonc` y una carpeta `.wrangler/` en el repositorio: no se commitean (bórralos).
-
-La publicación automática con cada push requiere conectar el proyecto al repositorio de GitHub desde el panel de Cloudflare
-(un proyecto creado por subida directa no se convierte después: habría que crear otro proyecto conectado).
+El proyecto anterior, `holoscoreops-capacitacion` (subida directa, sin Git), quedó sin uso: se puede borrar desde el panel.
 
 ## Cómo se actualizan los videos
 
@@ -57,7 +49,7 @@ git commit -m "Actualiza videos de <serie>"
 git push
 ```
 
-Después de subir, publica el sitio como se describe arriba (hoy no se publica solo con el push).
+Cloudflare Pages publica solo al recibir el push.
 
 Los MP4 son archivos binarios: cada versión nueva queda guardada en el historial para siempre. Conviene regrabar
 y hacer commit solo cuando el video realmente cambió.

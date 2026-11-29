@@ -5,65 +5,65 @@ WEBVTT
 Cada procedimiento tiene una receta: la lista de insumos que normalmente necesita. Abre Configuración de cirugía ambulatoria y elige el procedimiento para ver su receta vigente.
 
 2
-00:00:15.080 --> 00:00:24.041
+00:00:15.200 --> 00:00:24.161
 Para cambiar la receta, pulsa Nueva versión y ajusta las cantidades. La versión anterior no se pierde: queda en el historial.
 
 3
-00:00:30.920 --> 00:00:40.055
+00:00:31.040 --> 00:00:40.175
 Abre el caso quirúrgico y pulsa Logística de insumos. Aquí se controla todo el recorrido de los insumos de esta cirugía.
 
 4
-00:00:40.840 --> 00:00:54.247
+00:00:40.960 --> 00:00:54.367
 Pulsa Solicitar insumos de la receta. Elige la bodega de origen, la farmacia, y la bodega de destino, el quirófano. Pulsa Crear solicitud.
 
 5
-00:00:55.120 --> 00:01:04.681
+00:00:55.240 --> 00:01:04.801
 Pulsa Despachar: el inventario sale de la farmacia. Cuando el material llega al quirófano, pulsa Recibir, y el inventario entra a esa bodega.
 
 6
-00:01:05.480 --> 00:01:16.218
+00:01:05.600 --> 00:01:16.338
 Durante la cirugía, registra lo que realmente se usó. Pulsa Registrar consumo de insumo, elige la bodega del quirófano, el producto y la cantidad.
 
 7
-00:01:17.000 --> 00:01:28.322
+00:01:20.560 --> 00:01:31.882
 Si se usó algo que no estaba incluido en el contrato, marca el consumo como artículo adicional pendiente de cobro. Así se le cobrará aparte al paciente.
 
 8
-00:01:29.120 --> 00:01:43.241
+00:01:36.000 --> 00:01:50.121
 Lo que sobra se devuelve. En Devolver insumos sobrantes verás lo recibido, lo consumido y lo que se puede devolver. Escribe las cantidades y pulsa Solicitar devolución.
 
 9
-00:01:44.040 --> 00:01:51.327
+00:01:50.920 --> 00:01:58.207
 La devolución sigue el mismo camino, pero al revés: se despacha desde el quirófano y se recibe en la farmacia, que recupera el inventario.
 
 10
-00:01:52.120 --> 00:02:04.185
+00:01:59.000 --> 00:02:11.065
 Los adicionales llegan a Pendientes de cobro. Para cobrar uno, pulsa Cobrar y confirma. Se genera una factura aparte, sin volver a descontar inventario.
 
 11
-00:02:05.000 --> 00:02:14.190
+00:02:11.880 --> 00:02:21.070
 Si decides no cobrar un adicional, pulsa Condonar. El motivo es obligatorio y queda registrado, con la fecha y el usuario.
 
 12
-00:02:23.200 --> 00:02:32.710
+00:02:30.080 --> 00:02:39.590
 Cuando la cirugía terminó y los consumos están al día, pulsa Completar en el caso. El honorario de cada participante se congela con la tarifa de su rol.
 
 13
-00:02:33.560 --> 00:02:50.903
+00:02:40.440 --> 00:02:57.783
 Ahora los honorarios. Abre Liquidaciones de honorarios. Elige la semana con Fecha desde y Fecha hasta, y pulsa Generar liquidaciones semanales. Cada profesional recibe una liquidación con los casos completados.
 
 14
-00:02:51.640 --> 00:02:59.199
+00:02:58.520 --> 00:03:06.079
 Revisa el importe y pulsa Aprobar. Una liquidación aprobada ya no cambia, salvo con ajustes explicados.
 
 15
-00:02:59.960 --> 00:03:11.177
+00:03:06.840 --> 00:03:18.057
 Si hay que descontar o sumar algo, pulsa Agregar ajuste. Un monto negativo descuenta. Escribe el motivo, para que quede trazable.
 
 16
-00:03:13.400 --> 00:03:22.257
+00:03:20.280 --> 00:03:29.137
 Cuando pagues al profesional, pulsa Marcar como pagada. La liquidación queda cerrada, con el total ajustado.
 
 17
-00:03:23.040 --> 00:03:36.508
+00:03:29.920 --> 00:03:43.388
 Listo. Ya sabes llevar los insumos de una cirugía, resolver los cargos adicionales y pagar los honorarios. En el último video verás los cobros y la contabilidad.

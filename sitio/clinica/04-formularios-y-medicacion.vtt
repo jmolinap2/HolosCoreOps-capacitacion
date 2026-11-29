@@ -5,57 +5,57 @@ WEBVTT
 Cada documento clínico tiene su propio formulario. Abre Expedientes clínicos, elige al paciente, pulsa Crear documento clínico y elige el tipo. Por ejemplo, el formulario 008 de emergencia.
 
 2
-00:00:18.120 --> 00:00:27.268
+00:00:18.080 --> 00:00:27.228
 El formulario 008 recoge la atención de emergencia por secciones. Escribe un título y elige al responsable clínico.
 
 3
-00:00:28.680 --> 00:00:39.907
+00:00:34.240 --> 00:00:45.467
 Completa las secciones que correspondan: el profesional responsable, la condición actual y el plan de tratamiento. Guarda como borrador y termínalo cuando tengas todos los datos.
 
 4
-00:01:03.960 --> 00:01:16.181
+00:01:09.520 --> 00:01:21.741
 Para un procedimiento que necesita autorización, crea un consentimiento informado. Escribe el título, elige al responsable, y completa los propósitos, la intervención y los riesgos.
 
 5
-00:01:49.560 --> 00:02:00.339
+00:02:08.240 --> 00:02:19.019
 Pulsa Cerrar documento clínico y confirma. Si el paciente aún no firmó, el sistema te avisa: este documento exige la evidencia de la firma física.
 
 6
-00:02:01.120 --> 00:02:10.779
+00:02:19.800 --> 00:02:29.459
 Cierra el aviso y pulsa el clip para gestionar los adjuntos. Elige el archivo escaneado, indica que es evidencia de firma física, y guarda.
 
 7
-00:02:18.320 --> 00:02:27.666
+00:02:37.000 --> 00:02:46.346
 Con la evidencia adjunta, pulsa otra vez Cerrar documento clínico y confirma. El consentimiento queda cerrado y el adjunto se puede descargar.
 
 8
-00:02:28.520 --> 00:02:38.228
+00:02:47.200 --> 00:02:56.908
 Para indicar un medicamento, crea un documento de administración de medicamentos. Escribe el título, elige al responsable y su nombre como profesional.
 
 9
-00:02:40.920 --> 00:02:52.128
+00:03:13.680 --> 00:03:24.888
 En Órdenes de medicación, pulsa Agregar fila y escribe el medicamento, la presentación y dosis, la vía y la frecuencia. Agrega una observación y guarda el borrador.
 
 10
-00:03:10.040 --> 00:03:17.726
+00:03:42.800 --> 00:03:50.486
 Cuando la indicación está completa, ciérrala. Solo los documentos cerrados se pueden dispensar.
 
 11
-00:03:18.640 --> 00:03:28.491
+00:03:51.400 --> 00:04:01.251
 Ahora le toca a farmacia. En el expediente, el documento cerrado muestra el botón Dispensar. Pulsa para ver las órdenes del documento.
 
 12
-00:03:29.280 --> 00:03:38.047
+00:04:02.040 --> 00:04:10.807
 Pulsa Dispensar junto a la orden. Elige la bodega de farmacia, el producto del inventario y la cantidad que entregas.
 
 13
-00:03:38.840 --> 00:03:45.724
+00:04:13.160 --> 00:04:20.044
 Pulsa Dispensar. La entrega queda en el historial de la orden y el inventario de farmacia se descuenta solo.
 
 14
-00:03:46.520 --> 00:03:56.091
+00:04:20.840 --> 00:04:30.411
 Si se entregó algo por error, pulsa Revertir. El sistema pide el motivo, devuelve el producto a la bodega y conserva el registro en el historial.
 
 15
-00:03:59.640 --> 00:04:15.794
+00:04:33.960 --> 00:04:50.114
 Listo. Ya sabes completar los formularios clínicos, gestionar un consentimiento y dispensar medicación. Esta herramienta no reemplaza una receta legal ni el control de farmacia de tu establecimiento.
