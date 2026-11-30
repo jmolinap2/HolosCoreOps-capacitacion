@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:24.378
+Con el diagnóstico hecho, planifica el tratamiento y su cobro. En el listado de pacientes, busca a la persona y pulsa Facturar paciente. La primera vez, Holos crea el cliente de ventas del paciente con los datos que ya registraste, para que no los escribas de nuevo, y te lleva a su plan de tratamiento. También puedes llegar con el botón Plan de tratamiento.
+
+2
+00:00:25.160 --> 00:00:39.518
+Pulsa Nuevo plan de tratamiento. Ponle un nombre, por ejemplo, Rehabilitación inicial, y una nota con lo acordado con el paciente. Si lo deseas, indica una fecha de seguimiento. Pulsa Guardar.
+
+3
+00:00:42.920 --> 00:00:55.729
+Selecciona el plan en la lista y pulsa Agregar línea. Elige el servicio, la pieza dental, por ejemplo la 13, y revisa el precio y la cantidad. El precio viene del catálogo de servicios, y lo puedes ajustar.
+
+4
+00:00:56.480 --> 00:00:59.362
+Pulsa Agregar línea para guardarla en el plan.
+
+5
+00:01:02.000 --> 00:01:09.007
+Agrega otro procedimiento. Una limpieza no necesita pieza, así que deja ese campo vacío.
+
+6
+00:01:09.760 --> 00:01:18.247
+Cuando el paciente acepta el presupuesto, pulsa Aprobar. A partir de ahí el plan ya no se puede editar libremente y empieza a ejecutarse.
+
+7
+00:01:19.040 --> 00:01:29.784
+Cada vez que haces un procedimiento, márcalo como completado con el botón de la fila. El plan avanza y queda registrado qué se realizó. Aquí marcamos la limpieza.
+
+8
+00:01:30.560 --> 00:01:41.710
+Los procedimientos completados que aún no se facturaron se cobran desde el plan. Pulsa Generar factura, elige la bodega y confirma. Un procedimiento no se factura dos veces.
+
+9
+00:01:42.560 --> 00:01:49.098
+En el plan, cada línea indica si está pendiente o facturada, con el número de la factura.
+
+10
+00:01:49.920 --> 00:01:57.309
+La factura aparece en Ventas, Facturas, a nombre del paciente, sin que hayas tenido que volver a escribir sus datos.
+
+11
+00:01:58.080 --> 00:02:12.529
+Cuando el paciente paga, pulsa Registrar pago en la fila de la factura. Escribe el monto, elige la forma de pago, por ejemplo efectivo, y agrega una referencia si la hay. Puedes cobrar todo o solo una parte: el saldo queda pendiente.
+
+12
+00:02:13.280 --> 00:02:24.400
+Pulsa Registrar pago. El saldo de la factura baja a cero, y el pago queda registrado en la caja y en la contabilidad, sin que lo captures dos veces.
