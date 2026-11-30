@@ -5,13 +5,13 @@ WEBVTT
 Para relacionar un movimiento, empieza por el asiento contable. Busca su número y abre el detalle.
 
 2
-00:00:12.640 --> 00:00:20.675
-Comprueba que la cuenta y el importe correspondan al movimiento. El identificador de línea aparece en esta tabla.
+00:00:12.640 --> 00:00:22.175
+Comprueba que la cuenta y el importe correspondan al movimiento que quieres conciliar. Recuerda el número del asiento: lo usarás para elegir la línea.
 
 3
-00:00:21.480 --> 00:00:29.765
-En conciliación, escribe la cuenta, la referencia y el importe. Usa el identificador de la línea que acabas de revisar.
+00:00:22.960 --> 00:00:36.870
+En conciliación, elige la cuenta, escribe la referencia y el importe del estado, y elige la línea del asiento que acabas de revisar. La lista solo muestra las líneas de esa cuenta que todavía no están conciliadas.
 
 4
-00:00:37.360 --> 00:00:45.770
+00:00:48.600 --> 00:00:57.010
 Revisa la diferencia y, si tienes permiso, aprueba el registro. Una línea ya conciliada no puede utilizarse de nuevo.
