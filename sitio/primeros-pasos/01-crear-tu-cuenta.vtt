@@ -1,45 +1,45 @@
 WEBVTT
 
 1
-00:00:03.000 --> 00:00:12.314
+00:00:03.000 --> 00:00:11.896
 Para crear tu cuenta, abre la página de Holos y pulsa Comenzar ahora. No necesitas instalar nada: todo funciona desde el navegador.
 
 2
-00:00:13.120 --> 00:00:25.780
+00:00:12.680 --> 00:00:24.124
 Escribe el nombre de tu empresa. El identificador, que es el nombre con el que entrarán todos tus usuarios, se genera solo, y puedes cambiarlo con Editar. No se puede repetir.
 
 3
-00:00:26.560 --> 00:00:36.087
+00:00:24.920 --> 00:00:34.302
 Ahora tus datos: el usuario con el que entrarás, tu nombre, tu apellido y tu correo. Usa un correo al que tengas acceso, porque ahí te llegará el enlace.
 
 4
-00:00:38.720 --> 00:00:52.578
+00:00:35.120 --> 00:00:48.509
 Arriba ves el plan seleccionado, el Básico, sin costo. Acepta los términos de uso y la política de privacidad y pulsa Comenzar ahora. Holos todavía no crea nada: primero comprueba que el correo es tuyo.
 
 5
-00:00:53.360 --> 00:01:01.175
+00:00:49.320 --> 00:00:55.543
 La pantalla te avisa que revises tu bandeja. Si no lo ves en un minuto, mira también en correo no deseado.
 
 6
-00:01:01.960 --> 00:01:10.206
+00:00:56.360 --> 00:01:03.965
 Este es el correo que recibes. Pulsa el botón de confirmación: el enlace es de un solo uso y vale por 48 horas.
 
 7
-00:01:11.000 --> 00:01:18.826
-Al abrir el enlace ves el nombre de tu empresa y tu usuario. Escribe tu contraseña dos veces y pulsa Activar cuenta.
+00:01:04.760 --> 00:01:14.760
+Al abrir el enlace ves el nombre de tu empresa y tu usuario. Elige el giro Odontología, escribe tu contraseña dos veces y pulsa Activar cuenta.
 
 8
-00:01:21.680 --> 00:01:28.076
+00:01:15.560 --> 00:01:21.798
 Holos crea tu empresa con su propia base de datos. Toma un momento: espera sin cerrar la página.
 
 9
-00:01:28.840 --> 00:01:36.835
-Listo. La pantalla te recuerda con qué usuario entrar y que también existe el usuario admin. Pulsa Iniciar sesión.
+00:01:22.600 --> 00:01:34.765
+Listo. La pantalla te recuerda con qué usuario entrar y que también existe la cuenta técnica admin. Tu usuario tiene el rol Gerente general, separado del administrador. Pulsa Iniciar sesión.
 
 10
-00:01:37.640 --> 00:01:44.209
+00:01:35.560 --> 00:01:41.863
 Tu identificador ya viene escrito. Escribe tu usuario y tu contraseña y pulsa Iniciar sesión.
 
 11
-00:01:47.960 --> 00:01:55.909
-Ya estás dentro de tu empresa. En el siguiente video la configuras: la compañía, el giro de negocio y los usuarios de tu equipo.
+00:01:43.840 --> 00:01:54.548
+Ya estás dentro de tu empresa como gerente. La configuración de usuarios y roles corresponde al administrador técnico. En el siguiente video revisamos la configuración de la compañía.

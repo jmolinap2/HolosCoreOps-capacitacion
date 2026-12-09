@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:20.995
+Ya estás dentro. A la izquierda está el menú con los módulos de tu empresa, y arriba ves tu espacio de trabajo y tu usuario. En el panel aparecen las cifras del mes: ventas, compras, cuentas por cobrar y por pagar. Empiezan en cero porque todavía no hay movimientos.
+
+2
+00:00:21.800 --> 00:00:34.120
+Lo primero es completar los datos de tu empresa. Abre Compañías. Tu espacio nace con una compañía llamada Default. Pulsa Editar para ponerle los datos reales.
+
+3
+00:00:34.920 --> 00:00:41.525
+Escribe la razón social, que es el nombre legal, y el nombre comercial, con el que te conocen tus clientes.
+
+4
+00:00:43.880 --> 00:00:57.215
+Escribe tu identificación fiscal, el RUC, junto con el código del establecimiento y el punto de emisión de tus facturas. Estos datos salen en cada comprobante electrónico, así que revísalos con cuidado.
+
+5
+00:00:58.040 --> 00:01:01.945
+Agrega el teléfono y el correo de contacto de la empresa.
+
+6
+00:01:07.960 --> 00:01:26.200
+El ambiente queda en Pruebas, que es lo recomendable mientras aprendes: las facturas no tienen valor tributario. Más abajo, el perfil del negocio agrega categorías iniciales según tu tipo de negocio. No cambia permisos ni módulos y lo puedes cambiar después sin perder datos.
+
+7
+00:01:27.000 --> 00:01:48.125
+Al final eliges el giro de negocio de la compañía. Aquí aparecen solo los giros que tu plan incluye y que el equipo de Holos activó para tu empresa. Verás seleccionado el giro Odontología que elegiste al activar la cuenta. De eso depende qué menús y pantallas ves. Cada compañía necesita al menos un giro.
+
+8
+00:01:48.920 --> 00:01:56.730
+Pulsa Guardar. La compañía queda con los datos de tu empresa y su giro, y el menú se ajusta al giro elegido.
+
+9
+00:01:57.480 --> 00:02:09.415
+Holos prepara los períodos del año al crear la compañía. En Contabilidad, Períodos fiscales, puedes revisar qué meses están abiertos y generar el año siguiente cuando lo necesites.
+
+10
+00:02:10.200 --> 00:02:24.365
+Para crear usuarios o modificar roles, entra con la cuenta técnica administradora. El gerente opera el negocio con permisos diferentes. Consulta el tutorial de roles para conocer la asignación del equipo.
+
+11
+00:02:25.160 --> 00:02:37.600
+Con esto tu empresa está configurada. Desde el menú ya puedes registrar productos, clientes y ventas. Las guías de video de cada módulo están en el sitio de capacitación de Holos.
