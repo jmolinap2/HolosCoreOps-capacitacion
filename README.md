@@ -17,6 +17,12 @@ Cada serie es una carpeta con su propia página (`index.html` + `catalogo.js`), 
 La aplicación enlaza a cada serie desde `angular/src/assets/appconfig*.json` (clave `helpLinks`), con el formato
 `<sitio>/<serie>/#video-N`. Si cambia el nombre del sitio, hay que cambiar esa dirección en la aplicación.
 
+## Publicidad
+
+- `sitio/publicidad/`: videos, afiches por giro (`afiches/`) y el Word de volantes para imprimir (`volantes/`, dos por
+  hoja A4). Todo lo de `sitio/` queda público al publicar.
+- `herramientas/volantes/generar.py`: regenera el Word. No se publica.
+
 ## Publicación en Cloudflare Pages
 
 Un único proyecto de Cloudflare Pages:
