@@ -1,7 +1,7 @@
 # Volantes A5, dos por hoja A4 apaisada: HTML -> Chrome sin interfaz -> PNG a 300 dpi -> Word.
 # Uso: python herramientas/volantes/generar.py [bn]   (bn = versión para imprimir en blanco y negro)
 # Requisitos: segno, Pillow y python-docx.
-# Toma el logo y los iconos del repo HolosCoreOps, que debe estar al lado de este (con pnpm install hecho).
+# Toma los iconos del repo HolosCoreOps, que debe estar al lado de este (con pnpm install hecho).
 import pathlib, subprocess, sys, tempfile
 
 import segno
@@ -31,8 +31,8 @@ def celdas(lista, clase):
     return "".join(f'<div class="{clase}">{icono(i)}<span>{t}</span></div>' for i, t in lista)
 
 
-# El logo vigente de la app, sin copias aquí para que no se quede atrás.
-logo = (RAIZ.parent / "HolosCoreOps/angular/src/assets/img/holos-mark.svg").read_text(encoding="utf-8")
+# logo.svg es copia de angular/src/assets/img/holos-mark.svg: si cambia el de la app, actualizarlo.
+logo = (AQUI / "logo.svg").read_text(encoding="utf-8")
 qr = segno.make(URL, error="q").svg_inline(scale=10, border=2, omitsize=True)
 
 html = f"""<!doctype html><html lang="es"><meta charset="utf-8"><style>
