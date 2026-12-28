@@ -188,7 +188,9 @@ h1{font-size:clamp(26px,4.5vw,38px);line-height:1.15;margin:0 0 8px}
       vid.controls = true;
       vid.preload = 'metadata';
       vid.setAttribute('playsinline', '');
-      vid.src = v.file;
+      const start = Number(new URLSearchParams(location.search).get('start'));
+      const seek = location.hash === '#' + v.id && Number.isFinite(start) && start > 0;
+      vid.src = v.file + (seek ? '#t=' + start : '');
       if (v.subtitles) {
         var track = el('track');
         track.kind = 'subtitles';

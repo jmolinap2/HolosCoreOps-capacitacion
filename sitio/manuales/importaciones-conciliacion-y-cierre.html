@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Holos · importaciones conciliacion y cierre</title>
+<style>:root{color-scheme:light dark}body{font:1.05rem/1.6 system-ui;max-width:68ch;padding:1rem;margin:auto;overflow-wrap:anywhere}h1,h2,h3{line-height:1.2;margin-top:1.6em}</style>
+<main><h1>Importaciones desde Excel, conciliación del extracto, compras del SRI en lote y controles de cierre</h1>
+<p>Cuatro ayudas para no digitar a mano: subir listas desde Excel, conciliar el extracto del banco, descargar de una vez las facturas que le emitieron y revisar el mes antes de cerrarlo.</p>
+<h2>1. Importar clientes, proveedores, productos y plan de cuentas desde Excel</h2>
+<p>1. Abra la lista (por ejemplo Ventas → Clientes) y pulse Importar desde Excel.</p>
+<p>2. Pulse Descargar plantilla. Es un Excel con los encabezados correctos en su idioma. Llénelo, o copie sus datos con esos mismos encabezados. También sirve un archivo .csv.</p>
+<p>3. Elija el archivo en Archivo Excel o CSV. Holos muestra una vista previa: cuántas filas son Nuevas, cuántas Ya existen y cuántas tienen errores, con el número de fila y el motivo.</p>
+<p>4. Si hay errores, corrija el archivo y vuélvalo a subir: mientras haya errores no se graba nada.</p>
+<p>5. Pulse Importar. Solo se crean las filas nuevas; si sube el mismo archivo otra vez, no se duplica nada.</p>
+<p>Las mismas pantallas existen para proveedores, productos y plan de cuentas (en Contabilidad).</p>
+<h2>2. Conciliar el extracto del banco</h2>
+<p>Abra Contabilidad → Conciliación y la pestaña Extracto bancario.</p>
+<h3>Guardar el formato de su banco (una sola vez por banco)</h3>
+<p>Cada banco entrega el archivo con otras columnas y en otro orden. Un formato de banco le dice a Holos cuál columna del archivo es cada dato.</p>
+<p>1. Pulse el botón de Formatos de banco (al lado de «Formato del banco»).</p>
+<p>2. Escriba un nombre (por ejemplo «Pichincha») y suba un extracto de ese banco como muestra.</p>
+<p>3. Indique la fila del encabezado: la fila donde están los nombres de las columnas (los bancos suelen poner texto arriba).</p>
+<p>4. Elija qué columna es la fecha, la referencia y la descripción.</p>
+<p>5. En Cómo viene el valor elija una de tres: una sola columna con signo, columnas separadas de depósito y retiro, o una columna de tipo (por ejemplo «C» y «D») junto a un valor sin signo.</p>
+<p>6. Indique el formato de la fecha (dd/MM/yyyy, yyyy-MM-dd…) y el separador decimal (coma o punto). Pulse Guardar.</p>
+<p>Si deja el formato en Automático, Holos busca las columnas por su nombre (Fecha, Referencia, Descripción, Valor o Depósito/Retiro).</p>
+<h3>Importar y conciliar</h3>
+<p>1. Elija la cuenta del banco (contable) y el formato del banco.</p>
+<p>2. Pulse Importar desde Excel, suba el extracto y confirme. Las líneas ya cargadas antes no se duplican.</p>
+<p>3. Holos propone parejas: una línea del extracto con un movimiento del banco en sus libros, con el mismo valor y fecha dentro de los días de tolerancia. Revise y pulse Conciliar seleccionadas.</p>
+<p>4. Las líneas sin pareja no están en los libros (por ejemplo, una comisión). Registre el asiento, o ignore la línea indicando el motivo.</p>
+<h2>3. Descargar facturas recibidas del SRI en lote</h2>
+<p>En Facturación electrónica → Importar XML electrónico (permiso de importar):</p>
+<p>1. Pulse Importar claves del SRI.</p>
+<p>2. Pegue las claves de acceso (49 dígitos) o suba el reporte de comprobantes recibidos del portal del SRI (.txt o .csv). Holos busca las claves en el texto e ignora el resto. Máximo 1.000 por vez.</p>
+<p>3. Pulse Descargar comprobantes. Verá cuántas claves encontró, cuántas van a descargarse, cuántas ya estaban importadas o ya pedidas, y cuántas son inválidas.</p>
+<p>4. Holos descarga cada comprobante en segundo plano y consulta al SRI. En la pantalla aparece el panel Descargas del SRI con los pendientes, descargados y fallidos; la lista se actualiza sola.</p>
+<p>5. Si el SRI aún no autorizó un comprobante o no respondió, queda como fallido con su motivo. Más tarde pulse Reintentar fallidos.</p>
+<p>6. Los comprobantes descargados aparecen en la lista de la pantalla. Para pasarlos a una compra siga el flujo de siempre: Crear borrador de compra, elegir proveedor y clasificar las líneas.</p>
+<p>Holos no guarda ninguna clave del portal del SRI: solo consulta con la clave de acceso de cada comprobante.</p>
+<h2>4. Controles antes de cerrar el mes</h2>
+<p>En Contabilidad → Períodos fiscales, pulse el candado del mes. La revisión de cierre muestra, además de los asientos y los saldos por cobrar y por pagar, los Controles antes de cerrar:</p>
+<p> Control  ·  Qué significa  ·  Qué hacer </p>
+<p> Líneas de extracto bancario sin conciliar  ·  Movimientos del banco del mes que aún no tienen pareja  ·  Revisar abre la conciliación </p>
+<p> Activos sin la depreciación de este mes  ·  Activos fijos que todavía deprecian y no tienen su depreciación del mes  ·  Ejecutar depreciación la registra aquí mismo; Revisar abre los activos fijos </p>
+<p> Documentos electrónicos emitidos sin autorizar por el SRI  ·  Facturas y otros documentos emitidos en el mes que el SRI no ha autorizado  ·  Revisar abre los documentos electrónicos </p>
+<p> Facturas recibidas del SRI sin pasar a compra  ·  Facturas autorizadas que recibió y aún no son una compra  ·  Revisar abre la importación de XML </p>
+<p>Los controles solo avisan: no bloquean el cierre. Lo que sí lo bloquea sigue igual (asientos en borrador o descuadrados). Cuando todo está en orden, cada control muestra Nada pendiente y se pulsa Cerrar período.</p>
+<h2>Qué no hace</h2>
+<p>- No se conecta al banco: el extracto se sube como archivo.</p>
+<p>- No compara las cuentas por cobrar y por pagar con su cuenta contable: Holos no tiene definida una cuenta de control para ellas, así que esos saldos solo se muestran como información.</p></main></html>

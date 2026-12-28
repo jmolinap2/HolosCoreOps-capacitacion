@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Holos · cotizaciones y listas de precios</title>
+<style>:root{color-scheme:light dark}body{font:1.05rem/1.6 system-ui;max-width:68ch;padding:1rem;margin:auto;overflow-wrap:anywhere}h1,h2,h3{line-height:1.2;margin-top:1.6em}</style>
+<main><h1>Manual: cotizaciones, listas de precios, crédito de clientes y unidades alternas</h1>
+<p>Están en el menú Ventas (cotizaciones y listas de precios) y en Clientes y Productos (condiciones y unidades).</p>
+<p>Cada pantalla y cada acción exigen su permiso: quien solo tiene permiso de ver cotizaciones no ve los botones de crear,</p>
+<p>convertir ni anular, y si una opción no aparece en el menú, la pantalla tampoco se abre escribiendo su dirección. Pide a</p>
+<p>quien administra los roles que active lo que necesites.</p>
+<h2>Cotizaciones</h2>
+<p>1. Ventas &gt; Cotizaciones &gt; Crear cotización.</p>
+<p>2. Elige el cliente y el almacén. La vigencia se propone a 15 días; puedes cambiarla.</p>
+<p>3. Agregar producto/servicio. Al elegir el producto se propone su precio y su impuesto. Si el cliente tiene una</p>
+<p>   lista de precios, el precio propuesto es el de la lista para esa cantidad y cambia al cambiar la cantidad (por</p>
+<p>   ejemplo, 9,00 desde 1 unidad y 8,50 desde 10). Para un producto que está en la lista del cliente, el precio</p>
+<p>   guardado es siempre el de la lista, aunque escribas otro.</p>
+<p>4. El descuento es un valor en dinero por línea (no un porcentaje) y no puede superar el valor de la línea.</p>
+<p>5. Guarda. La cotización queda Vigente con su número (por ejemplo COT1-000007).</p>
+<p>Desde la lista o el detalle:</p>
+<p>- Convertir: crea un pedido con los mismos precios y descuentos, aunque la lista de precios haya cambiado</p>
+<p>  después de cotizar. Convertir dos veces devuelve el mismo pedido. La cotización pasa a Convertida en pedido y</p>
+<p>  ya no puede anularse.</p>
+<p>- Anular: solo una cotización vigente. Una anulada no se convierte.</p>
+<p>- Al pasar la fecha de vigencia sin convertirse, la cotización se muestra Vencida y no puede convertirse.</p>
+<p>La cotización no reserva existencias ni emite comprobantes. El pedido se confirma y se factura en Ventas &gt; Pedidos.</p>
+<h2>Listas de precios</h2>
+<p>1. Ventas &gt; Listas de precios &gt; Crear lista de precios. El código no se puede cambiar después.</p>
+<p>2. Cada línea fija el precio unitario de un producto desde una cantidad mínima. Ejemplo: desde 1 unidad a 10,00 y</p>
+<p>   desde 10 unidades a 8,00. Se aplica el tramo más alto que alcance la cantidad.</p>
+<p>3. La columna Precio base muestra el precio del producto para comparar.</p>
+<p>4. Para usarla, asígnala en la ficha del cliente. Los pedidos y las cotizaciones nuevas de ese cliente (y el punto de</p>
+<p>   venta) toman el precio de la lista, y los formularios de pedido y de cotización lo muestran antes de guardar.</p>
+<p>Al editar una lista se reemplazan sus líneas por las que veas en pantalla. Desactivarla no borra sus precios. El</p>
+<p>listado se filtra por estado (activa o inactiva) y se busca por código o nombre.</p>
+<h2>Crédito y plazo del cliente</h2>
+<p>En Clientes &gt; Editar:</p>
+<p>- Límite de crédito: con 0, el punto de venta no vende a crédito a ese cliente. Fuera del punto de venta, 0 no</p>
+<p>  aplica ningún límite. Con un valor mayor, una venta a crédito o una factura creada desde un pedido que haga pasar el</p>
+<p>  saldo del cliente de ese límite se rechaza con el aviso «La venta excede el límite de crédito disponible del</p>
+<p>  cliente»; cobra o sube el límite para continuar.</p>
+<p>- Plazo de pago (días): fija el vencimiento de la cuenta por cobrar de sus facturas.</p>
+<p>- Lista de precios: la que se aplica en sus pedidos y cotizaciones.</p>
+<h2>Unidades alternas del producto</h2>
+<p>En Productos &gt; Editar (producto ya creado) y con su unidad de medida definida:</p>
+<p>1. Agregar unidad e indica el código (por ejemplo CAJA) y cuántas unidades base contiene.</p>
+<p>2. Guardar unidades. Guardar de nuevo reemplaza el conjunto completo.</p>
+<p>El inventario siempre se lleva en la unidad base.</p>
+<p>Capturar una línea en otra unidad (en Ventas &gt; Pedidos y Compras &gt; Órdenes de compra): al elegir un producto</p>
+<p>con unidades alternas, la línea muestra una lista de Unidad de medida con la base y las alternas. Al cambiar a</p>
+<p>CAJA, el precio se reescala a ese precio por caja (por ejemplo 2,00 por unidad pasa a 24,00 por caja) y puedes</p>
+<p>corregirlo. Escribe la cantidad en cajas (2) y guarda: el documento queda en unidad base (24 unidades a 2,00), el</p>
+<p>total no cambia y el inventario se mueve en unidades. Al volver a abrir el pedido, la línea aparece en unidad base, no</p>
+<p>en cajas. Si el producto no tiene unidades alternas, la línea solo muestra su unidad base. Todavía no se puede elegir la</p>
+<p>unidad en el punto de venta, la cotización, la recepción ni las guías de remisión.</p>
+<h2>Descuento en la caja</h2>
+<p>En Cobrar y emitir, el descuento se escribe por línea (en el carrito) y por ticket (junto al pago), con un</p>
+<p>interruptor % / $ al lado del campo:</p>
+<p>- Con % (el valor inicial) escribes un porcentaje, por ejemplo 10, y el campo muestra debajo el monto que resulta</p>
+<p>  (= 3,80). Con $ escribes el monto directamente. Al cambiar el interruptor se conserva el mismo monto.</p>
+<p>- Un descuento no puede superar el valor de la línea, ni el del ticket el valor de la venta.</p>
+<p>- El total se actualiza al escribir, y Monto exacto propone el total ya con el descuento.</p>
+<p>- Hace falta el permiso de descuento de la caja. Sin él, el servidor rechaza la venta con un aviso de descuento; pide el</p>
+<p>  permiso a quien administra los roles. No hay tope porcentual ni aprobación de supervisor: el permiso es el control.</p>
+<p>El descuento de la cotización y del pedido todavía se escribe solo como monto en dinero.</p>
+<h2>Perfil del negocio</h2>
+<p>En Compañías &gt; Editar (o al crear una), Perfil del negocio agrega categorías de producto iniciales para tu tipo de</p>
+<p>negocio. No cambia permisos ni módulos, no borra nada y puede cambiarse después; las categorías que ya renombraste</p>
+<p>no se tocan.</p>
+<h2>Lo que no está cubierto</h2>
+<p>- No hay capturas versionadas de estas pantallas: el video 9 muestra el recorrido completo con una compañía de</p>
+<p>  demostración.</p>
+<p>- El rechazo por límite de crédito se probó al facturar un pedido en pantalla y, por servicio, en el punto de venta</p>
+<p>  (con límite 0 no vende a crédito; por encima del límite se rechaza).</p></main></html>

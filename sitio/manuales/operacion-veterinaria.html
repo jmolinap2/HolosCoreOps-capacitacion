@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Holos · operacion veterinaria</title>
+<style>:root{color-scheme:light dark}body{font:1.05rem/1.6 system-ui;max-width:68ch;padding:1rem;margin:auto;overflow-wrap:anywhere}h1,h2,h3{line-height:1.2;margin-top:1.6em}</style>
+<main><h1>Manual de operación veterinaria</h1>
+<p>Este recorrido guía la atención veterinaria desde el alta del tutor hasta la factura. Se ejecuta con el giro Atención veterinaria activo para la compañía; no usa pacientes ni citas humanas.</p>
+<h2>Antes de atender</h2>
+<p>1. En Giros de negocio, confirme que la compañía tiene activa Atención veterinaria.</p>
+<p>2. Asigne al usuario el rol con permisos de Veterinaria. La creación de usuario y la asignación de compañías son pasos independientes: sin compañía asignada no podrá operar.</p>
+<p>3. Configure en Parámetros del sistema las especies y razas que la compañía usará. En los parámetros generales de la compañía, configure vacunas y antiparasitarios.</p>
+<p>4. Para aplicar un preventivo, el producto debe estar activo, requerir lote y tener saldo en una bodega. Revise sus lotes y fechas de vencimiento antes de usarlo.</p>
+<h2>1. Registrar tutor y mascota</h2>
+<p>Abra Atención veterinaria → Mascotas. Primero busque al tutor: así se evita duplicar personas y el sistema crea o reutiliza el cliente que se usará al facturar.</p>
+<p>Después cree la mascota desde el tutor. Registre nombre, especie, raza si aplica, sexo, fecha de nacimiento o edad estimada, microchip y observaciones. Una mascota pertenece a una sola compañía y conserva su historial incluso si queda inactiva.</p>
+<h2>2. Programar la atención</h2>
+<p>Desde la mascota use Agendar. La cita veterinaria se guarda para el par tutor–mascota y no aparece en la agenda humana. Indique fecha, motivo y notas breves. Para cambiar su estado, use las acciones Completar o Cancelar; al cancelar, escriba el motivo solicitado.</p>
+<h2>3. Registrar consulta e historial</h2>
+<p>Abra Historial en la fila de la mascota y seleccione Crear consulta veterinaria. Elija al profesional responsable activo de la compañía y registre motivo, peso, temperatura cuando corresponda, examen, diagnóstico, tratamiento y receta. El historial ordena cronológicamente citas, consultas, preventivos y facturas de esa mascota.</p>
+<p>Si el profesional no existe, un usuario con permiso para gestionar profesionales puede usar Crear dentro del formulario y registrar nombre, identificación y registro profesional. Después de guardarlo queda seleccionado para la consulta.</p>
+<h3>Imprimir las indicaciones de una consulta</h3>
+<p>1. Escriba las indicaciones en Receta y guarde la consulta.</p>
+<p>2. En Atención veterinaria → Consultas, abra el historial de la mascota.</p>
+<p>3. En la fila de la consulta, pulse Receta. Revise la mascota, el tutor, la fecha y las indicaciones.</p>
+<p>4. Imprima o elija Guardar como PDF en el diálogo del navegador. La receta muestra el nombre y registro del profesional guardados en la consulta. En consultas anteriores sin profesional, complete esos datos y firme en papel.</p>
+<p>La acción aparece en consultas con indicaciones guardadas. Si no se abre el diálogo, permita ventanas emergentes para Holos y vuelva a intentarlo.</p>
+<h2>4. Aplicar vacuna o antiparasitario</h2>
+<p>En el historial, seleccione Aplicar preventivo. Elija el elemento del catálogo, la bodega y el producto configurado. El sistema selecciona el lote vigente por vencimiento próximo (FEFO); solo use un lote distinto cuando sea una excepción justificada.</p>
+<p>La dosis y la próxima fecha se derivan del parámetro configurado y del día real de aplicación. La operación es idempotente: repetir una solicitud con la misma clave no descuenta dos veces el inventario.</p>
+<p>En Preventivos revise los próximos y vencidos para preparar el contacto manual con el tutor. El sistema no envía recordatorios automáticamente desde esta pantalla.</p>
+<h2>5. Facturar la atención</h2>
+<p>Desde el historial elija Crear factura veterinaria. El tutor se propone como pagador; puede elegir otro cliente activo de la misma compañía cuando corresponda. Agregue únicamente productos o servicios activos con precio e impuesto configurados.</p>
+<p>La referencia de mascota y especie se crea antes de la emisión electrónica, para conservarla en la información adicional del XML. La pantalla no inventa precios ni impuestos: corrija esos datos en el producto antes de facturar.</p>
+<h2>Facturación electrónica</h2>
+<p>La factura queda vinculada al historial veterinario inmediatamente. Para enviarla y autorizarla ante el SRI, la compañía necesita su configuración fiscal, un certificado válido del ambiente correspondiente, un impuesto configurado en cada línea gravada y la identificación correcta del receptor. El envío y la autorización ya se verificaron con datos sintéticos en el ambiente de pruebas del SRI.</p>
+<h2>Ayuda rápida</h2>
+<p> Situación  ·  Qué revisar </p>
+<p> No aparece el menú veterinario  ·  Giro activo, permisos del rol y compañía seleccionada. </p>
+<p> No permite aplicar el preventivo  ·  Producto activo con seguimiento de lote, saldo disponible y catálogo preventivo configurado. </p>
+<p> Una mascota no aparece  ·  Tutor, mascota y usuario deben pertenecer a la misma compañía. Revise si la mascota fue marcada inactiva. </p>
+<p> No se puede emitir electrónicamente  ·  Configuración fiscal, certificado y ambiente SRI de la compañía. </p>
+<h2>Alcance verificado</h2>
+<p>El recorrido interno tutor → mascota → agenda → consulta → preventivo por lote → factura vinculada se verificó en local con datos sintéticos el 28 de octubre de 2026. Consulte la evidencia E2E para los resultados, límites y capturas completas.</p></main></html>
